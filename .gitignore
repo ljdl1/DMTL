@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+/data/
+/work_dirs/
+/visdrone_pretrain/
+*.pth
+*.pt
+*.ckpt
+*.log
+.env
+.DS_Store
